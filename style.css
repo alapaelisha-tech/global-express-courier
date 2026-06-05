@@ -1,0 +1,7 @@
+body{font-family:Arial,sans-serif;margin:0;background:#f4f4f4}
+header{background:#0b3b6e;color:#fff;padding:25px;text-align:center}
+nav{background:#154f8b;padding:10px;text-align:center}
+nav a{color:#fff;text-decoration:none;margin:0 10px}
+.hero,.panel{background:#fff;max-width:900px;margin:20px auto;padding:20px;border-radius:8px}
+input{width:100%;padding:10px;margin:8px 0;box-sizing:border-box}
+button{padding:10px 15px}

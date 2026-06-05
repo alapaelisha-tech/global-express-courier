@@ -1,0 +1,3 @@
+let data=JSON.parse(localStorage.getItem('trackingData')||'{"GEC123456":{"status":"In Transit","location":"New York, USA"}}');
+function track(){let n=document.getElementById('trackNo').value;let r=document.getElementById('result');r.innerHTML=data[n]?'<h3>'+data[n].status+'</h3><p>'+data[n].location+'</p>':'Tracking number not found';}
+function addTracking(){data[tn.value]={status:st.value,location:loc.value};localStorage.setItem('trackingData',JSON.stringify(data));alert('Saved');}

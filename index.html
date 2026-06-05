@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>Global Express Courier</title><link rel='stylesheet' href='style.css'></head>
+<body>
+<header><h1>Global Express Courier</h1><p>Fast • Secure • Worldwide</p></header>
+<nav><a href='#'>Home</a> <a href='#track'>Track</a> <a href='#admin'>Admin</a></nav>
+<section class='hero'>
+<h2>Track Your Shipment</h2>
+<input id='trackNo' placeholder='Enter tracking number'>
+<button onclick='track()'>Track</button>
+<div id='result'></div>
+</section>
+<section id='admin' class='panel'>
+<h2>Admin Panel</h2>
+<input id='tn' placeholder='Tracking Number'>
+<input id='st' placeholder='Status'>
+<input id='loc' placeholder='Location'>
+<button onclick='addTracking()'>Add / Update</button>
+</section>
+<script src='app.js'></script>
+</body></html>
